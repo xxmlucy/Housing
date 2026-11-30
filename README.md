@@ -16,7 +16,7 @@ Exploratory analysis, feature engineering, and linear regression for home sale p
 
 ## Overview
 
-A two-part project that predicts house sale prices from Cook County Assessor's Office (CCAO) data: about 205k property sales with 62 features. It was built as Project 1 for UC Berkeley's Data 100 (Principles and Techniques of Data Science), Spring 2022. **Part A** covers EDA and feature engineering. **Part B** builds reusable preprocessing pipelines, fits and compares linear regression models, and discusses fairness in property tax assessment. That includes the regressive assessment problem reported by the Chicago Tribune.
+A two-part project that predicts house sale prices from Cook County Assessor's Office (CCAO) data: about 205k property sales with 62 features. It was built as Project 1 for UC Berkeley's Data 100 (Principles and Techniques of Data Science). **Part A** covers EDA and feature engineering. **Part B** builds reusable preprocessing pipelines, fits and compares linear regression models, and discusses fairness in property tax assessment. That includes the regressive assessment problem reported by the Chicago Tribune.
 
 ## Highlights
 
@@ -82,4 +82,4 @@ Python, Jupyter, pandas, NumPy, scikit-learn, Matplotlib, seaborn
 
 ## Acknowledgments
 
-Built for **UC Berkeley Data 100: Principles and Techniques of Data Science** (Spring 2022). The project skeleton, questions, data, and autograder tests were provided by the course staff. I wrote the solution code, the custom model, and the written answers. The classmates I discussed the project with are credited at the top of each notebook.
+Built for **UC Berkeley Data 100: Principles and Techniques of Data Science**. The project skeleton, questions, data, and autograder tests were provided by the course staff. I wrote the solution code, the custom model, and the written answers. The classmates I discussed the project with are credited at the top of each notebook.
